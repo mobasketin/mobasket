@@ -6,5 +6,5 @@ temp_interactive_push.bat
 
 # Private server notes (access details, deployment state)
 SERVER_NOTES.md
-config.bat
 node_modules
+config.bat
